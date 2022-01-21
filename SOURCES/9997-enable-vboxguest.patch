@@ -1,0 +1,5 @@
+--- a/src/vboxguest/Makefile
++++ b/src/vboxguest/Makefile
+@@ -4 +4 @@
+-obj-$(CONFIG_VBOXGUEST) += vboxguest.o
++obj-m += vboxguest.o

@@ -1,0 +1,5 @@
+--- a/src/vboxsf/Makefile
++++ b/src/vboxsf/Makefile
+@@ -3 +3 @@
+-obj-$(CONFIG_VBOXSF_FS) += vboxsf.o
++obj-m += vboxsf.o

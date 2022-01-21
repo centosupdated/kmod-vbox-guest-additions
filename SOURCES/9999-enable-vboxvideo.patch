@@ -1,0 +1,5 @@
+--- a/src/vboxvideo/Makefile
++++ b/src/vboxvideo/Makefile
+@@ -6 +6 @@
+-obj-$(CONFIG_DRM_VBOXVIDEO) += vboxvideo.o
++obj-m += vboxvideo.o
