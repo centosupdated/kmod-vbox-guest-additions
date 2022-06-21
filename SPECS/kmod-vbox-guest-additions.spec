@@ -2,7 +2,7 @@
 
 %global driver_version 5.14.0-87.el9
 
-%global kernel_version 5.14.0-105.el9
+%global kernel_version 5.14.0-115.el9
 
 %global debug_package %{nil}
 
@@ -17,7 +17,7 @@
 
 Name:             kmod-%{pkg}
 Version:          5.14.0.87
-Release:          5%{?dist}
+Release:          6%{?dist}
 Summary:          Virtual Box Guest Additions
 
 License:          GPLv2 and (GPLv2 or CDDL-1.0) and MIT
@@ -147,6 +147,9 @@ fi
 
 
 %changelog
+* Tue Jun 21 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.87-6
+- Rebuild for 5.14.0-115.el9
+
 * Tue Jun 07 2022 Kmods SIG <sig-kmods@centosproject.org> - 5.14.0.87-5
 - Rebuild for 5.14.0-105.el9
 
